@@ -1,0 +1,1 @@
+ [This file includes documentation, detailed descriptions and history of implemented algorithms ](https://www.dropbox.com/s/62rcafis44i6cfy/Narek_Atayan_Diploma.pptx?dl=0)
